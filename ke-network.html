@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>K—E Official Network</title>
+<style>
+:root{--bg:#eef0f6;--ink:#14161f;--mute:#555b70;--glass:rgba(255,255,255,.55);--edge:rgba(255,255,255,.8);--shadow:0 10px 40px rgba(40,50,90,.14);--a:#5b6cff;--b:#ff7ac8;--c:#4fd1c5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d0f17;--ink:#eef0fa;--mute:#a3a9c0;--glass:rgba(30,34,52,.55);--edge:rgba(255,255,255,.14);--shadow:0 10px 40px rgba(0,0,0,.5)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Inter","SF Pro Display",system-ui,sans-serif;min-height:100vh;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(40vw 40vw at 15% 10%,var(--a),transparent 70%),radial-gradient(35vw 35vw at 85% 25%,var(--b),transparent 70%),radial-gradient(40vw 40vw at 50% 95%,var(--c),transparent 70%);opacity:.35}
+.glass{background:var(--glass);border:1px solid var(--edge);border-radius:28px;box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.35);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%)}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(2.4rem,7vw,5rem)}h2{font-size:clamp(1.8rem,4vw,2.8rem)}h3{font-size:1.2rem}
+p{margin:0 0 1em;color:var(--mute)}a{color:inherit}
+main{max-width:1120px;margin:0 auto;padding:0 20px}section{padding:56px 0}
+nav{position:sticky;top:calc(12px + env(safe-area-inset-top,0px));z-index:10;margin:12px auto 0;max-width:1120px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 22px;border-radius:999px;width:calc(100% - 24px)}
+nav b{font-family:Georgia,serif;font-size:1.15rem}
+.links{display:flex;gap:4px;flex-wrap:wrap}.links a{padding:8px 14px;border-radius:999px;text-decoration:none;font-size:.9rem}.links a:hover,.links a:focus-visible{background:var(--glass)}
+.menu{display:none}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;border:1px solid var(--edge);background:var(--glass);color:var(--ink);font:inherit;font-weight:600;text-decoration:none;cursor:pointer;backdrop-filter:blur(12px);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.pri{background:linear-gradient(135deg,var(--a),var(--b));color:#fff;border-color:transparent}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.hero{padding:90px 0 40px}.hero p{font-size:1.2rem;max-width:560px}
+.feat{display:grid;grid-template-columns:1.1fr 1fr;gap:0;overflow:hidden;margin-top:32px}
+.feat .pv{min-height:260px;background:linear-gradient(135deg,var(--a),var(--b) 60%,var(--c));display:grid;place-items:center;color:#fff;font:700 3rem Georgia,serif}
+.feat .tx{padding:32px}.tag{display:inline-block;padding:4px 12px;border-radius:999px;background:var(--glass);border:1px solid var(--edge);font-size:.8rem;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{padding:24px}.card .ph{height:120px;border-radius:18px;margin-bottom:14px;background:linear-gradient(135deg,var(--c),var(--a));opacity:.8}
+.search{width:100%;max-width:420px;padding:12px 20px;border-radius:999px;border:1px solid var(--edge);background:var(--glass);color:var(--ink);font:inherit;margin-bottom:20px}
+details{padding:16px 22px;margin-bottom:10px}summary{cursor:pointer;font-weight:600}
+form{display:grid;gap:12px;padding:28px;max-width:560px}
+input,textarea{padding:12px 16px;border-radius:16px;border:1px solid var(--edge);background:var(--glass);color:var(--ink);font:inherit}
+.note{font-size:.85rem;padding:12px 18px;margin:16px 0}footer{padding:40px 20px 60px;text-align:center;color:var(--mute)}
+@media(max-width:760px){.feat{grid-template-columns:1fr}.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;padding:12px;border-radius:24px;background:var(--bg);border:1px solid var(--edge)}.links.open{display:flex}.menu{display:inline-flex}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<nav class="glass" aria-label="Main"><b>K—E Network</b>
+<div class="links" id="links"><a href="#websites">Websites</a><a href="#projects">Projects</a><a href="#updates">Updates</a><a href="#community">Community</a><a href="#team">Team</a><a href="#events">Events</a><a href="#faq">Help</a><a href="#contact">Contact</a></div>
+<button class="btn menu" id="mb" aria-expanded="false" aria-controls="links">Menu</button></nav>
+<main>
+<header class="hero"><h1>One network for everything K—E.</h1><p>Announcements, artists, releases and projects across every official K—E platform, gathered in one place.</p>
+<a class="btn pri" href="https://k-entertainment.base44.app" target="_blank" rel="noopener noreferrer">Visit Official Website</a>
+<div class="glass feat"><div class="pv" aria-hidden="true">K—E</div><div class="tx"><span class="tag">Official Website</span><h2>K—E Official Website</h2><p>Your official destination for K—E announcements, artist updates, releases, projects, and entertainment content.</p><a class="btn pri" href="https://k-entertainment.base44.app" target="_blank" rel="noopener noreferrer">Visit Official Website</a></div></div></header>
+
+<section id="websites"><h2>Website directory</h2><input class="search" id="q" type="search" placeholder="Search websites" aria-label="Search websites"><div class="grid" id="dir"></div></section>
+<section id="about"><h2>About K—E</h2><div class="grid"><div class="glass card"><h3>Mission</h3><p>Sample text. Edited in the admin dashboard once connected.</p></div><div class="glass card"><h3>Vision</h3><p>Sample text.</p></div><div class="glass card"><h3>Values</h3><p>Sample text.</p></div></div></section>
+<section id="projects"><h2>Our projects</h2><div class="grid" id="proj"></div></section>
+<section id="updates"><h2>Latest updates</h2><div class="grid" id="upd"></div></section>
+<section id="community"><h2>Community</h2><div class="glass card"><p>Join the conversation, read the guidelines and find important resources.</p><a class="btn" href="#contact">Discord link goes here</a></div></section>
+<section id="partners"><h2>Partnerships</h2><div class="grid" id="par"></div></section>
+<section id="team"><h2>Our team</h2><div class="grid" id="tm"></div></section>
+<section id="events"><h2>Events and activities</h2><div class="grid" id="ev"></div></section>
+<section id="coming"><h2>Coming soon</h2><div class="glass card"><span class="tag">Preview</span><h3>Next platform</h3><p>Expected launch to be announced.</p></div></section>
+<section id="faq"><h2>FAQ and help center</h2>
+<details class="glass"><summary>How do I reach support?</summary><p>Use the contact form below.</p></details>
+<details class="glass"><summary>Are all K—E websites official?</summary><p>Only sites marked Official in the directory are run by K—E.</p></details></section>
+<section id="contact"><h2>Contact us</h2>
+<form class="glass" id="cf"><label>Name<input required name="n"></label><label>Email<input required type="email" name="e"></label><label>Subject<input required name="s"></label><label>Message<textarea required rows="4" name="m"></textarea></label><button class="btn pri" type="submit">Send message</button><p class="note glass" id="msg" role="status">This preview does not save messages yet. Saving needs the Supabase connection.</p></form></section>
+</main>
+<footer>© K—E Official Network · Sample content shown until the backend is connected</footer>
+<script>
+const $=id=>document.getElementById(id);
+const D={dir:[["K—E Official Website","Announcements, artist updates and releases.","Official","https://k-entertainment.base44.app"],["Sample platform","Placeholder entry for a future site.","Planned","#"]],
+proj:["Project one","Project two","Project three"],upd:["Welcome to the network","First announcement"],par:["Partner one","Partner two"],tm:["Team member","Team member"],ev:["Upcoming event","Past event"]};
+const card=(t,d,x,u)=>`<article class="glass card"><div class="ph"></div>${x?`<span class="tag">${x}</span>`:""}<h3>${t}</h3>${d?`<p>${d}</p>`:"<p>Sample entry.</p>"}${u&&u!="#"?`<a class="btn" href="${u}" target="_blank" rel="noopener noreferrer">Visit Website</a>`:""}</article>`;
+function dir(f=""){const r=D.dir.filter(w=>(w[0]+w[1]).toLowerCase().includes(f.toLowerCase()));$("dir").innerHTML=r.length?r.map(w=>card(...w)).join(""):'<p>No websites match that search. Try a different word.</p>'}
+dir();$("q").oninput=e=>dir(e.target.value);
+[["proj","proj"],["upd","upd"],["par","par"],["tm","tm"],["ev","ev"]].forEach(([i,k])=>$(i).innerHTML=D[k].map(t=>card(t)).join(""));
+$("cf").onsubmit=e=>{e.preventDefault();$("msg").textContent="Not saved: connect Supabase to store messages."};
+$("mb").onclick=()=>{const o=$("links").classList.toggle("open");$("mb").setAttribute("aria-expanded",o)};
+</script></body></html>
